@@ -1,12 +1,12 @@
 # SPI Command Processing System
 
-Owner: Naga-bhushanam1
+Verilog SPI command processor featuring a 4-entry FIFO and register bank.
 
-Verilog SPI command processor with a 4-entry FIFO and register bank.
+## Project materials
 
-This folder contains project documentation and reference media, including
-architecture, datapath, FSM, simulation, synthesis, timing, and utilization
-materials.
+- `docs/Project_Report.pdf` — project report
+- `docs/Project_Notes.doc` — supporting project notes
+- `docs/Presentation.pptx` — project presentation
+- `docs/images/` — architecture, datapath, FSM, RTL, simulation, and results figures
 
-The RTL source, simulation testbench, and constraint files are not included in
-this folder.
+RTL source, simulation testbench, and FPGA constraints are not included yet.
